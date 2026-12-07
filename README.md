@@ -11,4 +11,4 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/jonathan-ahlbom/">LinkedIn</a> &nbsp;·&nbsp; Podcast <i>Delta</i> (in Swedish) on <a href="https://open.spotify.com/show/033tbgENlXmVD9ok6SQHRh">Spotify</a> and <a href="https://podcasts.apple.com/us/podcast/delta-samtal-om-ai-och-f%C3%B6r%C3%A4ndring/id1896885698">Apple Podcasts</a>
 </p>
-<p align="center"><sub>Activity updated 2026-12-06.</sub></p>
+<p align="center"><sub>Activity updated 2026-12-07.</sub></p>
