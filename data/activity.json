@@ -2,40 +2,12 @@
  "label": "Contributions",
  "unit": "contributions",
  "source": "My GitHub contributions, counted the same way as GitHub's own calendar.",
- "updated": "2026-12-19",
- "total": 8064,
+ "updated": "2026-12-20",
+ "total": 8084,
  "accounts": {
-  "jonathanahlbom": 8064
+  "jonathanahlbom": 8084
  },
  "days": [
-  {
-   "date": "2025-12-14",
-   "count": 0
-  },
-  {
-   "date": "2025-12-15",
-   "count": 1
-  },
-  {
-   "date": "2025-12-16",
-   "count": 5
-  },
-  {
-   "date": "2025-12-17",
-   "count": 2
-  },
-  {
-   "date": "2025-12-18",
-   "count": 14
-  },
-  {
-   "date": "2025-12-19",
-   "count": 24
-  },
-  {
-   "date": "2025-12-20",
-   "count": 0
-  },
   {
    "date": "2025-12-21",
    "count": 0
@@ -1290,7 +1262,7 @@
   },
   {
    "date": "2026-10-30",
-   "count": 37
+   "count": 38
   },
   {
    "date": "2026-10-31",
@@ -1398,7 +1370,7 @@
   },
   {
    "date": "2026-11-26",
-   "count": 102
+   "count": 104
   },
   {
    "date": "2026-11-27",
@@ -1454,7 +1426,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 69
+   "count": 71
   },
   {
    "date": "2026-12-11",
@@ -1482,7 +1454,7 @@
   },
   {
    "date": "2026-12-17",
-   "count": 21
+   "count": 26
   },
   {
    "date": "2026-12-18",
@@ -1490,6 +1462,10 @@
   },
   {
    "date": "2026-12-19",
+   "count": 10
+  },
+  {
+   "date": "2026-12-20",
    "count": 0
   }
  ]
