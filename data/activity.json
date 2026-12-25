@@ -2,7 +2,7 @@
  "label": "Contributions",
  "unit": "contributions",
  "source": "My GitHub contributions, counted the same way as GitHub's own calendar.",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "total": 8124,
  "accounts": {
   "jonathanahlbom": 8124
@@ -1482,6 +1482,10 @@
   },
   {
    "date": "2026-12-24",
+   "count": 0
+  },
+  {
+   "date": "2026-12-25",
    "count": 0
   }
  ]
